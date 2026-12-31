@@ -157,7 +157,7 @@ Breast-MRI-Classification/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/rahmaessaiem-jpg/Breast_MRI_Classification.git
 cd Breast-MRI-Classification
 ```
 
